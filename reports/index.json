@@ -1,13 +1,47 @@
 {
-  "colorPalette": "amber-warm",
-  "axiTheme": "flat",
-  "glass": false,
-  "glassSurfaces": false,
+  "colorPalette": "rose-pink",
+  "axiTheme": "glass",
+  "glass": true,
+  "glassSurfaces": true,
   "generator": {
     "app": "axibridge",
     "version": "3.25.0"
   },
   "entries": [
+    {
+      "id": "20261128-195308-jnix",
+      "title": "Flowsn",
+      "commanders": [
+        "Flowsn"
+      ],
+      "guild": {
+        "id": "E377E769-5DBB-46EC-8DF5-07253C9A46DB",
+        "name": "Death By Tea",
+        "tag": "CUP"
+      },
+      "dateStart": "2026-11-28T19:53:08.000Z",
+      "dateEnd": "2026-11-28T21:01:12.617Z",
+      "dateLabel": "28/11/2026 19:53:08 - 28/11/2026 21:01:12",
+      "url": "https://admiral-bellion.github.io/wvw/?report=20261128-195308-jnix",
+      "publishedBy": "admiral-bellion",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 34,
+            "color": "#64748b"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 4,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 19,
+        "avgEnemySize": 37
+      }
+    },
     {
       "id": "20261113-181642-xy87",
       "title": "Mr Bobbels, Salem Engi",
