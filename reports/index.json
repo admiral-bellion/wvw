@@ -5,9 +5,38 @@
   "glassSurfaces": true,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.25.2"
   },
   "entries": [
+    {
+      "id": "20261205-183045-bfeh",
+      "title": "Serial Sugar Daddy",
+      "commanders": [
+        "Serial Sugar Daddy"
+      ],
+      "guild": {
+        "id": "E377E769-5DBB-46EC-8DF5-07253C9A46DB",
+        "name": "Death By Tea",
+        "tag": "CUP"
+      },
+      "dateStart": "2026-12-05T18:30:45.000Z",
+      "dateEnd": "2026-12-05T20:34:52.384Z",
+      "dateLabel": "05/12/2026 18:30:45 - 05/12/2026 20:34:52",
+      "url": "https://admiral-bellion.github.io/wvw/?report=20261205-183045-bfeh",
+      "publishedBy": "admiral-bellion",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 39,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 22,
+        "avgEnemySize": 37
+      }
+    },
     {
       "id": "20261128-195308-jnix",
       "title": "Flowsn",
