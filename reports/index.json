@@ -5,9 +5,43 @@
   "glassSurfaces": true,
   "generator": {
     "app": "axibridge",
-    "version": "3.33.0"
+    "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261211-182707-gr3s",
+      "title": "Präk",
+      "commanders": [
+        "Präk"
+      ],
+      "guild": {
+        "id": "90E6761F-F884-EF11-8465-06D1970130F4",
+        "name": "Yabbba Dabbba",
+        "tag": "DOO"
+      },
+      "dateStart": "2026-12-11T18:27:07.000Z",
+      "dateEnd": "2026-12-11T20:09:14.021Z",
+      "dateLabel": "11/12/2026 18:27:07 - 11/12/2026 20:09:14",
+      "url": "https://admiral-bellion.github.io/wvw/?report=20261211-182707-gr3s",
+      "publishedBy": "admiral-bellion",
+      "summary": {
+        "borderlandsPct": 0.8974358974358975,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 35,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 4,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 38,
+        "avgEnemySize": 64
+      }
+    },
     {
       "id": "20261209-185954-249x",
       "title": "Flowsn",
